@@ -1,0 +1,12 @@
+streamlit
+pandas
+joblib
+scikit-learn
+openpyxl
+streamlit
+pandas
+joblib
+scikit-learn
+openpyxl
+ploty
+
